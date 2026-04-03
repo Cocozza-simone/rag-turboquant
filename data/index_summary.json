@@ -1,0 +1,21 @@
+{
+  "document": {
+    "name": "2504.19874v1.pdf",
+    "pages": 25,
+    "path": "/mnt/okcomputer/upload/2504.19874v1.pdf"
+  },
+  "processing": {
+    "chunks_created": 185,
+    "chunk_size": 500,
+    "chunk_overlap": 80,
+    "embedding_dimension": 384,
+    "embedding_method": "TF-IDF",
+    "vector_store": "FAISS Flat"
+  },
+  "extracted_concepts": {
+    "algorithms": 10,
+    "theorems": 10,
+    "equations": 6
+  },
+  "vector_store_path": "/mnt/okcomputer/output/turboquant_ollama_system/vector_store"
+}
